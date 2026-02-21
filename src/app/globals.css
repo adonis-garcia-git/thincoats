@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #121010;
+  --color-surface: #1a1816;
+  --color-surface-light: #242120;
+  --color-border: #2e2a28;
+  --color-border-light: #3d3835;
+  --color-foreground: #e8e4e0;
+  --color-foreground-muted: #9a9490;
+  --color-accent: #D4A843;
+  --color-accent-hover: #e0b84f;
+  --color-accent-muted: #b8922e;
+  --color-secondary: #6889a8;
+  --color-secondary-hover: #7a9dbe;
+  --color-danger: #c45050;
+  --color-success: #4a9a5a;
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-foreground-muted);
+}
+
+/* Paint swatch component styles */
+.paint-swatch {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.paint-swatch-lg {
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+/* Technique badges */
+.technique-badge {
+  font-size: 0.75rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}

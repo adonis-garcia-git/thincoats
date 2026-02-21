@@ -1,0 +1,1612 @@
+[
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Abaddon Black",
+    "hex": "#231F20",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Mephiston Red",
+    "hex": "#960C09",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Macragge Blue",
+    "hex": "#0F3D7C",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Caliban Green",
+    "hex": "#003D15",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Averland Sunset",
+    "hex": "#FBB81C",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Leadbelcher",
+    "hex": "#888D91",
+    "type": "base",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Retributor Armour",
+    "hex": "#C39E41",
+    "type": "base",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Rakarth Flesh",
+    "hex": "#A29882",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Bugmans Glow",
+    "hex": "#834F44",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Zandri Dust",
+    "hex": "#B9A56E",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Mechanicus Standard Grey",
+    "hex": "#39484A",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Celestra Grey",
+    "hex": "#90A8A8",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Screamer Pink",
+    "hex": "#7A0E52",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Naggaroth Night",
+    "hex": "#3B2B50",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Corax White",
+    "hex": "#FFFFFF",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Death Guard Green",
+    "hex": "#6D7C3E",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Balthasar Gold",
+    "hex": "#A47552",
+    "type": "base",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Warplock Bronze",
+    "hex": "#654741",
+    "type": "base",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Thousand Sons Blue",
+    "hex": "#00506F",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Base",
+    "name": "Khorne Red",
+    "hex": "#6A0001",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "White Scar",
+    "hex": "#FFFFFF",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Evil Sunz Scarlet",
+    "hex": "#C01411",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Calgar Blue",
+    "hex": "#2A497F",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Warpstone Glow",
+    "hex": "#0F702A",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Yriel Yellow",
+    "hex": "#FFD900",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Cadian Fleshtone",
+    "hex": "#C47752",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Kislev Flesh",
+    "hex": "#D1A570",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Ushabti Bone",
+    "hex": "#BBB473",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Administratum Grey",
+    "hex": "#949B95",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Dawnstone",
+    "hex": "#697068",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Fenrisian Grey",
+    "hex": "#6D94B3",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Auric Armour Gold",
+    "hex": "#C5923A",
+    "type": "layer",
+    "finish": "metallic",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Ironbreaker",
+    "hex": "#A1A6A9",
+    "type": "layer",
+    "finish": "metallic",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Runefang Steel",
+    "hex": "#C3CACE",
+    "type": "layer",
+    "finish": "metallic",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Stormhost Silver",
+    "hex": "#D4D8DC",
+    "type": "layer",
+    "finish": "metallic",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Xereus Purple",
+    "hex": "#47125A",
+    "type": "layer",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Layer",
+    "name": "Liberator Gold",
+    "hex": "#C8A343",
+    "type": "layer",
+    "finish": "metallic",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Shade",
+    "name": "Nuln Oil",
+    "hex": "#14100E",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Shade",
+    "name": "Agrax Earthshade",
+    "hex": "#35291B",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Shade",
+    "name": "Reikland Fleshshade",
+    "hex": "#CA6C4D",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Shade",
+    "name": "Druchii Violet",
+    "hex": "#6B3678",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Shade",
+    "name": "Carroburg Crimson",
+    "hex": "#A82A52",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Shade",
+    "name": "Biel-Tan Green",
+    "hex": "#1B8045",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Shade",
+    "name": "Drakenhof Nightshade",
+    "hex": "#193659",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Shade",
+    "name": "Seraphim Sepia",
+    "hex": "#D7A94E",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Shade",
+    "name": "Casandora Yellow",
+    "hex": "#F0B330",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Shade",
+    "name": "Nuln Oil Gloss",
+    "hex": "#14100E",
+    "type": "shade",
+    "finish": "gloss",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Contrast",
+    "name": "Black Templar",
+    "hex": "#1A1613",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Contrast",
+    "name": "Blood Angels Red",
+    "hex": "#C11519",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Contrast",
+    "name": "Ultramarines Blue",
+    "hex": "#294F86",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Contrast",
+    "name": "Dark Angels Green",
+    "hex": "#004228",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Contrast",
+    "name": "Iyanden Yellow",
+    "hex": "#FFCF36",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Contrast",
+    "name": "Skeleton Horde",
+    "hex": "#C4A56D",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Contrast",
+    "name": "Apothecary White",
+    "hex": "#C7D3D4",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Contrast",
+    "name": "Guilliman Flesh",
+    "hex": "#D1814E",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Contrast",
+    "name": "Plaguebearer Flesh",
+    "hex": "#94A53B",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Contrast",
+    "name": "Shyish Purple",
+    "hex": "#553363",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Technical",
+    "name": "Astrogranite",
+    "hex": "#757679",
+    "type": "technical",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Technical",
+    "name": "Stirland Mud",
+    "hex": "#492B00",
+    "type": "technical",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Technical",
+    "name": "Blood for the Blood God",
+    "hex": "#6C0A09",
+    "type": "technical",
+    "finish": "gloss",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Technical",
+    "name": "Nihilakh Oxide",
+    "hex": "#6CB79E",
+    "type": "technical",
+    "finish": "matte",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Technical",
+    "name": "Lahmian Medium",
+    "hex": "#F5F5F5",
+    "type": "technical",
+    "finish": "matte",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Technical",
+    "name": "Typhus Corrosion",
+    "hex": "#3D3024",
+    "type": "technical",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Dry",
+    "name": "Necron Compound",
+    "hex": "#B4BDC0",
+    "type": "dry",
+    "finish": "metallic",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Dry",
+    "name": "Ryza Rust",
+    "hex": "#EC6B25",
+    "type": "dry",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Dry",
+    "name": "Terminatus Stone",
+    "hex": "#C8B99B",
+    "type": "dry",
+    "finish": "matte",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Citadel",
+    "range": "Dry",
+    "name": "Sigmarite",
+    "hex": "#CAA25B",
+    "type": "dry",
+    "finish": "metallic",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Dead White",
+    "hex": "#FFFFFF",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Heavy Red",
+    "hex": "#B71010",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Bloody Red",
+    "hex": "#CE0018",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Heavy Blue",
+    "hex": "#1B4F8E",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Ultramarine Blue",
+    "hex": "#23358C",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Dark Green",
+    "hex": "#003E0C",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Goblin Green",
+    "hex": "#3B7A23",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Sunblast Yellow",
+    "hex": "#FFEC00",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Black",
+    "hex": "#0A0A0A",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Cold Grey",
+    "hex": "#8B939E",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Bronze Fleshtone",
+    "hex": "#C67944",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Elf Skintone",
+    "hex": "#D69E68",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Dwarf Skin",
+    "hex": "#D4875C",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Bone White",
+    "hex": "#E3D7AE",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Beasty Brown",
+    "hex": "#674226",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Charred Brown",
+    "hex": "#47241C",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Scarlett Red",
+    "hex": "#9B1115",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Imperial Blue",
+    "hex": "#1F356F",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Stonewall Grey",
+    "hex": "#B3AFA6",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Chainmail Silver",
+    "hex": "#B0B7BB",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Glorious Gold",
+    "hex": "#C09830",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Polished Gold",
+    "hex": "#D4A640",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Bright Bronze",
+    "hex": "#AB7B3C",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Hammered Copper",
+    "hex": "#AD6934",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Tinny Tin",
+    "hex": "#7A5332",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Silver",
+    "hex": "#C7C9CB",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Game Ink Black",
+    "hex": "#100C08",
+    "type": "shade",
+    "finish": "gloss",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Game Ink Red",
+    "hex": "#AA1010",
+    "type": "shade",
+    "finish": "gloss",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Game Ink Blue",
+    "hex": "#0B1D7A",
+    "type": "shade",
+    "finish": "gloss",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Warlord Purple",
+    "hex": "#582358",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Sick Green",
+    "hex": "#C4D643",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Game Color",
+    "name": "Scurvy Green",
+    "hex": "#005843",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Flat Black",
+    "hex": "#0A0A0A",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "White",
+    "hex": "#FEFEFE",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Flat Red",
+    "hex": "#AA1316",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Dark Prussian Blue",
+    "hex": "#232D4B",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "German Camouflage Black Brown",
+    "hex": "#1E110A",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Dark Yellow",
+    "hex": "#C7A83E",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Flat Earth",
+    "hex": "#7E5B30",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Khaki",
+    "hex": "#A08551",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Medium Grey",
+    "hex": "#808C8E",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Olive Green",
+    "hex": "#424A20",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Burnt Umber",
+    "hex": "#542B19",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Sky Blue",
+    "hex": "#85B1CB",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Sunny Skin Tone",
+    "hex": "#EBC89E",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Basic Skin Tone",
+    "hex": "#D49E72",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Buff",
+    "hex": "#C8B273",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Iraqi Sand",
+    "hex": "#C4A76E",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Vallejo",
+    "range": "Model Color",
+    "name": "Neutral Grey",
+    "hex": "#6B6B6B",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Matt Black",
+    "hex": "#1B1B1B",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Matt White",
+    "hex": "#FCFCFC",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Pure Red",
+    "hex": "#C51918",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Crystal Blue",
+    "hex": "#3480A8",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Ultramarine Blue",
+    "hex": "#1C3576",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Greenskin",
+    "hex": "#5D8A30",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Angel Green",
+    "hex": "#003C1F",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Daemonic Yellow",
+    "hex": "#FFD800",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Desert Yellow",
+    "hex": "#C9A84C",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Dragon Red",
+    "hex": "#8B1A1A",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Skeleton Bone",
+    "hex": "#D9C490",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Fur Brown",
+    "hex": "#6A3C1F",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Leather Brown",
+    "hex": "#5B3A1C",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Uniform Grey",
+    "hex": "#5B6268",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Ash Grey",
+    "hex": "#959B99",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Barbarian Flesh",
+    "hex": "#D0885C",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Tanned Flesh",
+    "hex": "#C0784C",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Alien Purple",
+    "hex": "#5C2D82",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Pixie Pink",
+    "hex": "#EA6BA7",
+    "type": "base",
+    "finish": "matte",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Gun Metal",
+    "hex": "#6D7279",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Shining Silver",
+    "hex": "#B0B6BC",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Plate Mail Metal",
+    "hex": "#9DA2A6",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Greedy Gold",
+    "hex": "#C19A30",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Weapon Bronze",
+    "hex": "#A76B3B",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Rough Iron",
+    "hex": "#4F5358",
+    "type": "metallic",
+    "finish": "metallic",
+    "opacity": "opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Quickshade Wash Strong Tone",
+    "hex": "#3B2810",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Quickshade Wash Dark Tone",
+    "hex": "#1A1510",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Quickshade Wash Soft Tone",
+    "hex": "#594927",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Quickshade Wash Blue Tone",
+    "hex": "#1F3A66",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Quickshade Wash Green Tone",
+    "hex": "#1A4C28",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Quickshade Wash Red Tone",
+    "hex": "#8C2020",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Warpaints",
+    "name": "Quickshade Wash Purple Tone",
+    "hex": "#52246E",
+    "type": "shade",
+    "finish": "satin",
+    "opacity": "transparent",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Absolution Green",
+    "hex": "#1E5C2E",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Blood Red",
+    "hex": "#B91C1C",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Crusader Skin",
+    "hex": "#C88C60",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Hoplite Gold",
+    "hex": "#BF9D2A",
+    "type": "contrast",
+    "finish": "metallic",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Pallid Bone",
+    "hex": "#D5C9A0",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Slaughter Red",
+    "hex": "#A01515",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Holy White",
+    "hex": "#E8E6E0",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Gravelord Grey",
+    "hex": "#555D65",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Mega Blue",
+    "hex": "#1A3D8F",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Malignant Green",
+    "hex": "#3B8C2E",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Brooding Purple",
+    "hex": "#4A2069",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Hardened Leather",
+    "hex": "#6B3E20",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  },
+  {
+    "brand": "Army Painter",
+    "range": "Speedpaints",
+    "name": "Runic Grey",
+    "hex": "#7A8085",
+    "type": "contrast",
+    "finish": "satin",
+    "opacity": "semi-opaque",
+    "discontinued": false
+  }
+]
